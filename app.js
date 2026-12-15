@@ -46,3 +46,59 @@ window.addEventListener(
   },
   { once: false }
 ); // still listen to other clicks, just ignore them
+
+// Public visitor count from visits.apoorvdarshan.com, shown in the hero's top-right corner.
+// Runs only on the deployed site and counts this browser at most once a day (UTC);
+// if the count can't be loaded, nothing is shown.
+const VISITS_URL = "https://visits.apoorvdarshan.com/v1/redbull";
+const VISIT_DAY_KEY = "visit-day";
+
+function loadVisits(onCount) {
+  if (
+    location.protocol !== "https:" ||
+    /^(localhost|127\.|\[::1\])/.test(location.hostname)
+  ) {
+    return;
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  let counted;
+  try {
+    counted = localStorage.getItem(VISIT_DAY_KEY) === today;
+  } catch (e) {
+    // Storage blocked: only read the count, so this browser can't inflate it.
+    counted = true;
+  }
+  fetch(VISITS_URL, {
+    method: counted ? "GET" : "POST",
+    headers: { Accept: "application/json" },
+  })
+    .then((response) => (response.ok ? response.json() : null))
+    .then((data) => {
+      const visits = data && data.visits;
+      if (typeof visits !== "number" || !Number.isFinite(visits) || visits <= 0) {
+        return;
+      }
+      try {
+        localStorage.setItem(VISIT_DAY_KEY, today);
+      } catch (e) {
+        // Storage blocked: still show the count.
+      }
+      onCount(visits);
+    })
+    .catch(() => {});
+}
+
+function formatVisits(n) {
+  return (
+    new Intl.NumberFormat("en-US").format(n) +
+    (n === 1 ? " visitor" : " visitors")
+  );
+}
+
+const visitCount = document.getElementById("visitCount");
+if (visitCount) {
+  loadVisits((visits) => {
+    visitCount.textContent = formatVisits(visits);
+    visitCount.hidden = false;
+  });
+}

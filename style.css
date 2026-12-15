@@ -361,3 +361,14 @@ body {
   background-color: #444c56;
   color: #ffffff;
 }
+
+/* Visitor count: small label in the hero's top-right corner, under the header icons */
+.visit-count {
+  position: absolute;
+  top: 0.8rem;
+  right: 2.6rem;
+  z-index: 4;
+  font-size: 0.85rem;
+  color: #555;
+  pointer-events: none;
+}
