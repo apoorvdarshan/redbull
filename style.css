@@ -268,6 +268,8 @@ body {
 .content {
   text-align: center;
   padding-top: 2.5rem; /* was likely higher, now less to move it up */
+  padding-left: 1rem;
+  padding-right: 1rem;
   position: relative;
   z-index: 4;
 }
@@ -371,4 +373,87 @@ body {
   font-size: 0.85rem;
   color: #555;
   pointer-events: none;
+}
+
+/* Below 1220px the centred nav pill no longer fits between the logo and the
+   icons (it wraps and covers the logo), so it moves to its own row under them. */
+@media (max-width: 1220px) {
+  .site-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "left right"
+      "nav nav";
+    row-gap: 0.8rem;
+  }
+  .header-left {
+    grid-area: left;
+  }
+  .header-right {
+    grid-area: right;
+  }
+  .navbar {
+    grid-area: nav;
+    justify-self: center;
+    position: static;
+    transform: none;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.5rem;
+  }
+}
+
+/* Side by side the three characters need about 1000px: scale them with the
+   screen width so all three stay in view. On these narrower screens the city
+   would shrink to a thin strip, so let it fill the lower half of the hero. */
+@media (max-width: 1000px) {
+  .character {
+    height: 27vw;
+  }
+  .character-1 {
+    height: 44vw;
+  }
+  .cityscape img {
+    min-height: 50vh;
+    object-fit: cover;
+    object-position: 25% 100%;
+  }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  /* the header is taller here, so let the hero fill the rest of the screen
+     instead of a fixed 90vh that pushes the characters below the fold */
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+  .hero {
+    flex: 1 0 auto;
+    height: auto;
+    min-height: 460px;
+  }
+  .site-header {
+    padding: 1rem;
+  }
+  .header-left,
+  .header-right {
+    gap: 0.6rem;
+  }
+  .navbar {
+    align-items: center;
+    gap: 0.5rem 1.2rem;
+    padding: 0.6rem 1rem;
+    border-radius: 1.5rem;
+  }
+  .content h1 {
+    font-size: 2rem;
+  }
+  /* keep the count under the header icons, which sit closer to the edge here */
+  .visit-count {
+    right: 1.6rem;
+  }
 }
