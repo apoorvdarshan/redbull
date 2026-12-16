@@ -1,39 +1,50 @@
-# Red Bull cartoon landing page
+# 🥫 Red Bull-Themed Landing Page
 
-[Open the live page](https://redbull.apoorvdarshan.com) · [View the source](https://github.com/apoorvdarshan/redbull)
+A creatively reimagined landing page inspired by the official Red Bull website, built using **HTML, CSS, and Vanilla JavaScript**. While it's not a clone, the layout pays homage to the original design—with my own custom visuals, easter eggs, and animations to give it a fun, personalized twist.
 
-I reimagined [Red Bull’s cartoons page](https://www.redbull.com/in-en/cartoons) as a fitness-themed scene above a city skyline. I drew the characters and used HTML, CSS and vanilla JavaScript to give each one a different rhythm.
+## 🔗 Live Preview
 
-Watch the clouds for a flying visitor. **Click anywhere to start the background music.** The header is a design mockup; only the GitHub link opens another page.
+🌐 [Live Site](https://redbull.apoorvdarshan.com)
 
-| Red Bull’s original page | My version |
-| --- | --- |
-| ![Screenshot of Red Bull’s cartoons page](assets/redbull-original.png) | ![Fitness landing page with cartoon characters above the city](assets/my-version.png) |
+## 💻 GitHub Repository
 
-## See it in motion
+📂 [View Code](https://github.com/apoorvdarshan/redbull)
 
-https://github.com/user-attachments/assets/4b3f3f16-35d9-45fb-88c0-911d17c0dd9f
+## ✨ Highlights
 
-## Try it locally
+- 🎨 Custom-drawn illustrations and layout
+- 🐣 Hidden **easter eggs** for viewers to discover!
+- 🚴‍♀️ Fitness-focused message with energetic theme
+- 📱 Responsive layout and fun interactions
+- 💡 Inspired by [Red Bull’s official website](https://www.redbull.com/in-en/cartoons)
 
-Clone the repository and open `index.html` in a browser. There’s no build step. If you prefer a local server, use Python 3:
+## 📸 Visual Comparison
 
-```sh
-git clone https://github.com/apoorvdarshan/redbull.git
-cd redbull
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+| Original Website | My Version |
+|------------------|------------|
+| ![Red Bull Original](assets/redbull-original.png) | ![My Website](assets/my-version.png) |
 
-Open http://127.0.0.1:8000. The header icons load from cdnjs, and the public visitor counter stays hidden locally.
+## 🛠️ Built With
 
-## Play with the animation
+- HTML5  
+- CSS3 (Animations, Flex/Grid)  
+- JavaScript (Vanilla)
 
-- **Cloud speed:** In [style.css](style.css), change the `.cloud-1` animation duration from `50s` to `10s` and reload. The other six clouds keep their own speeds.
-- **Character movement:** In [app.js](app.js), change `translateY(-10px)` to `translateY(-20px)` to double the height of each bounce. The three characters complete a cycle in 3, 3.5 and 4 seconds.
-- **Artwork:** [index.html](index.html) layers the sky, characters and skyline using images from [assets](assets/).
+- ## 📸 Preview
+- https://github.com/user-attachments/assets/4b3f3f16-35d9-45fb-88c0-911d17c0dd9f
+
+
+
+## 📬 Connect
+
+Created by [Apoorv Darshan](https://github.com/apoorvdarshan)  
+Open to feedback, forks, and improvements!
 
 ---
 
-Created by [Apoorv Darshan](https://github.com/apoorvdarshan) for design practice. This independent project has no affiliation with Red Bull. Feedback and forks are welcome.
+## ⭐ Show Support
 
-[MIT License](LICENSE)
+Star ⭐ the repo if you found it useful or inspiring!
+
+> This project was made for fun & practice. No affiliation with Red Bull.  
+> Built to showcase design skills, creativity, and attention to detail 🧠
