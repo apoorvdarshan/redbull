@@ -51,7 +51,7 @@ window.addEventListener(
 // Runs only on the deployed site and counts this browser at most once a day (UTC);
 // if the count can't be loaded, nothing is shown.
 const VISITS_URL = "https://visits.apoorvdarshan.com/v1/redbull";
-const VISIT_DAY_KEY = "visit-day";
+const VISIT_DAY_KEY = "redbull:visit-day";
 
 function loadVisits(onCount) {
   if (
