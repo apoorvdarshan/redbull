@@ -4,7 +4,7 @@ A creatively reimagined landing page inspired by the official Red Bull website, 
 
 ## 🔗 Live Preview
 
-🌐 [Live Site](https://apoorvdarshan.github.io/redbull/)
+🌐 [Live Site](https://redbull.apoorvdarshan.com/)
 
 ## 💻 GitHub Repository
 
