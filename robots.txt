@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://redbull.apoorvdarshan.com/sitemap.xml

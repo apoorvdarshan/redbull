@@ -2,9 +2,9 @@
 
 A creatively reimagined landing page inspired by the official Red Bull website, built using **HTML, CSS, and Vanilla JavaScript**. While it's not a clone, the layout pays homage to the original design—with my own custom visuals, easter eggs, and animations to give it a fun, personalized twist.
 
-## 🔗 Live Preview
+## 🔗 Run it
 
-🌐 [Live Site](https://redbull.apoorvdarshan.com/)
+There is no hosted version. To see it, clone the repository and open `index.html` in a browser.
 
 ## 💻 GitHub Repository
 
